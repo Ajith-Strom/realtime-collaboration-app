@@ -1,0 +1,20 @@
+# Compiled executables
+*.exe
+
+# Archives
+*.zip
+
+# Python Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Application Data
+server_files/
+cider_feedback.csv

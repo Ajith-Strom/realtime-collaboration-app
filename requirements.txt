@@ -1,0 +1,13 @@
+# Runtime dependencies for server.py and client.py
+# Server uses only Python standard library
+
+# Client dependencies
+numpy>=1.26,<3
+opencv-python>=4.8,<5
+Pillow>=10,<12
+mss>=9,<10
+pyaudio>=0.2.13,<0.3
+
+# Build tool (for creating standalone executables)
+pyinstaller>=6.3,<7
+
